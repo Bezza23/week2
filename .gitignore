@@ -1,0 +1,11 @@
+# Virtual Environment
+venv/
+env/
+
+# Python files
+__pycache__/
+*.pyc
+
+# Data files (Deliverables)
+*.csv
+*.db
