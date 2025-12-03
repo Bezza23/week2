@@ -1,2 +1,7 @@
 google-play-scraper
 pandas
+# New requirements for Task 2
+transformers
+torch # Required by transformers for PyTorch backend
+scikit-learn
+nltk
