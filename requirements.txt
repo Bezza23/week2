@@ -5,3 +5,4 @@ transformers
 torch # Required by transformers for PyTorch backend
 scikit-learn
 nltk
+psycopg2-binary
